@@ -1,0 +1,10 @@
+{
+  "rata_rata": 0.042,
+  "batas": [
+    0.02,
+    0.06
+  ],
+  "jumlah_data": 6816,
+  "roc_auc_uji": 0.725,
+  "pr_auc_uji": 0.103
+}
